@@ -1,8 +1,8 @@
 cask "kolmafia" do
-  version "29534"
-  sha256 "40c2f8c23f795b2a1a280b8e1c70dabde2f3e3b292741e813af821c387459170"
+  version "29535"
+  sha256 "c4d852d64de543fc93b1778fc489e33fe8cc2281eca7e0e2bbb3d6d722ce9977"
 
-  url "https://github.com/kolmafia/kolmafia/releases/download/r29534/KoLmafia-26.12.29534.dmg",
+  url "https://github.com/kolmafia/kolmafia/releases/download/r29535/KoLmafia-26.12.29535.dmg",
       verified: "github.com/kolmafia/kolmafia"
   name "KoLmafia"
   desc "Cross-platform application to interface with online RPG Kingdom of Loathing 🍸"
